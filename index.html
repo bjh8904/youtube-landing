@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>유튜브 콘텐츠 소개 | 채널명</title>
+  <meta name="description" content="채널 소개, 대표 콘텐츠, 업로드 일정, 구독 유도까지 한 번에 담은 유튜브 콘텐츠 소개 페이지" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+      <div id="top"></div>
+  <!-- Top Notice -->
+  <div class="topbar" role="status" aria-live="polite">
+    <div class="container topbar__inner">
+      <span class="badge">NEW</span>
+      <span class="topbar__text">매주 1편 업로드 · QnA/정보형 콘텐츠 · 구독하고 알림 켜기!</span>
+      <button class="topbar__close" type="button" aria-label="알림 닫기" data-topbar-close>×</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="홈으로">
+        <span class="brand__logo" aria-hidden="true">▶</span>
+        <span class="brand__text">
+          <strong id="channelNameText">채널명</strong>
+          <small>콘텐츠 소개</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#contents">콘텐츠</a>
+        <a href="#schedule">업로드</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">문의</a>
+      </nav>
+
+      <div class="header__cta">
+        <button class="btn btn--ghost" type="button" data-theme-toggle aria-label="테마 전환">
+          <span aria-hidden="true">🌙</span>
+          <span class="btn__text">테마</span>
+        </button>
+        <a class="btn btn--primary" href="#subscribe">구독하러 가기</a>
+      </div>
+
+      <button class="hamburger" type="button" aria-label="모바일 메뉴 열기" aria-expanded="false" data-menu-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div class="mobileNav" data-mobile-nav hidden>
+      <div class="container mobileNav__inner">
+        <a href="#contents" data-nav-close>콘텐츠</a>
+        <a href="#schedule" data-nav-close>업로드</a>
+        <a href="#faq" data-nav-close>FAQ</a>
+        <a href="#contact" data-nav-close>문의</a>
+        <a class="btn btn--primary mobileNav__btn" href="#subscribe" data-nav-close>구독하러 가기</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <p class="hero__kicker">YouTube Channel</p>
+        <h1 class="hero__title">
+          <span class="accent">핵심만</span> 빠르게,
+          <br />
+          도움이 되는 <span class="accent">QnA 콘텐츠</span>
+        </h1>
+        <p class="hero__desc">
+          매주 정리형/실전형 주제로 “바로 써먹을 수 있는 정보”를 전달합니다.
+          <br />아래에서 대표 영상과 업로드 일정을 확인하세요.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#contents">대표 콘텐츠 보기</a>
+          <button class="btn btn--secondary" type="button" data-open-video>
+            채널 소개 영상 보기
+          </button>
+        </div>
+
+        <div class="hero__stats" aria-label="채널 지표">
+          <div class="stat">
+            <strong data-counter="125">0</strong>
+            <span>업로드 영상</span>
+          </div>
+          <div class="stat">
+            <strong data-counter="3200">0</strong>
+            <span>구독자</span>
+          </div>
+          <div class="stat">
+            <strong data-counter="180000">0</strong>
+            <span>누적 조회수</span>
+          </div>
+        </div>
+
+        <div class="hero__chips" aria-label="주요 키워드">
+          <span class="chip">#QnA</span>
+          <span class="chip">#실전팁</span>
+          <span class="chip">#1분요약</span>
+          <span class="chip">#정리형</span>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <div class="cardPreview">
+          <div class="cardPreview__top">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          </div>
+          <div class="cardPreview__thumb">
+            <div class="playIcon">▶</div>
+          </div>
+          <div class="cardPreview__body">
+            <div class="skeleton line w80"></div>
+            <div class="skeleton line w60"></div>
+            <div class="skeleton line w90"></div>
+            <div class="skeleton pill w40"></div>
+          </div>
+        </div>
+        <div class="glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contents -->
+  <section class="section" id="contents">
+    <div class="container">
+      <div class="sectionHead">
+        <h2>대표 콘텐츠</h2>
+        <p>카테고리별로 골라보고, 검색도 가능합니다.</p>
+      </div>
+
+      <div class="controls">
+        <div class="tabs" role="tablist" aria-label="콘텐츠 카테고리">
+          <button class="tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">전체</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-filter="qna">QnA</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-filter="tips">실전팁</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-filter="shorts">쇼츠</button>
+        </div>
+
+        <div class="search">
+          <label class="srOnly" for="searchInput">영상 검색</label>
+          <input id="searchInput" type="search" placeholder="제목/키워드 검색 (예: 토익, 정책, 인터뷰)" />
+        </div>
+      </div>
+
+      <div class="grid" id="videoGrid" aria-label="영상 목록">
+        <!-- JS로 카드 렌더링 -->
+      </div>
+
+      <div class="center">
+        <button class="btn btn--ghost" type="button" id="loadMoreBtn">더 보기</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section class="section section--alt" id="schedule">
+    <div class="container">
+      <div class="sectionHead">
+        <h2>업로드 일정</h2>
+        <p>꾸준함을 ‘보이는 형태’로 약속합니다.</p>
+      </div>
+
+      <div class="schedule">
+        <div class="schedule__card">
+          <h3>정규 업로드</h3>
+          <p class="muted">매주 1편 · 저녁 8시(예시)</p>
+          <ul class="list">
+            <li><span class="pill">월</span> QnA / 상담형 주제</li>
+            <li><span class="pill">수</span> 실전팁 / 체크리스트</li>
+            <li><span class="pill">금</span> 쇼츠 / 60초 요약</li>
+          </ul>
+        </div>
+
+        <div class="schedule__card">
+          <h3>콘텐츠 흐름</h3>
+          <p class="muted">시청자가 “다음 편”을 기대하도록 설계</p>
+          <ol class="list">
+            <li>문제 제기(현장/경험 기반)</li>
+            <li>핵심 정리(3~5개 포인트)</li>
+            <li>실행 팁(바로 적용 가능)</li>
+            <li>다음 편 예고 + 질문 유도</li>
+          </ol>
+        </div>
+
+        <div class="schedule__card">
+          <h3>알림 설정 가이드</h3>
+          <p class="muted">놓치지 않는 가장 쉬운 방법</p>
+          <div class="steps">
+            <div class="step"><span class="step__num">1</span> 채널 구독</div>
+            <div class="step"><span class="step__num">2</span> 종(🔔) 클릭</div>
+            <div class="step"><span class="step__num">3</span> ‘전체’ 알림 선택</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section class="section" id="subscribe">
+    <div class="container">
+      <div class="cta">
+        <div class="cta__copy">
+          <h2>구독으로 가장 빠르게 받아보기</h2>
+          <p class="muted">
+            영상 아래 댓글로 질문을 남기면 다음 QnA의 소재가 됩니다.
+            <br />협업/인터뷰도 환영합니다.
+          </p>
+
+          <div class="cta__actions">
+            <a class="btn btn--primary" id="subscribeBtn" href="#" target="_blank" rel="noopener">
+              유튜브 채널로 이동
+            </a>
+            <button class="btn btn--secondary" type="button" data-copy-link>
+              채널 링크 복사
+            </button>
+          </div>
+
+          <p class="tiny muted">
+            * 아래 “설정”에서 채널명과 채널 URL을 바꾸면 버튼이 자동 반영됩니다.
+          </p>
+        </div>
+
+        <div class="cta__panel">
+          <h3>채널 설정</h3>
+          <div class="formRow">
+            <label for="channelName">채널명</label>
+            <input id="channelName" type="text" placeholder="예: 소셜포커스TV" />
+          </div>
+          <div class="formRow">
+            <label for="channelUrl">채널 URL</label>
+            <input id="channelUrl" type="url" placeholder="https://www.youtube.com/@yourchannel" />
+          </div>
+          <button class="btn btn--ghost w100" type="button" id="applySettingsBtn">적용</button>
+
+          <div class="divider"></div>
+
+          <h3>문의 남기기</h3>
+          <form id="contactForm" class="form">
+            <div class="formRow">
+              <label for="name">이름</label>
+              <input id="name" name="name" type="text" required placeholder="홍길동" />
+            </div>
+            <div class="formRow">
+              <label for="email">이메일</label>
+              <input id="email" name="email" type="email" required placeholder="name@example.com" />
+            </div>
+            <div class="formRow">
+              <label for="message">내용</label>
+              <textarea id="message" name="message" rows="4" required placeholder="협업/인터뷰/문의 내용을 적어주세요."></textarea>
+            </div>
+            <button class="btn btn--primary w100" type="submit">문의 내용 복사</button>
+            <p class="tiny muted">* 서버 전송 없이, 작성 내용을 클립보드로 복사해 드립니다.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--alt" id="faq">
+    <div class="container">
+      <div class="sectionHead">
+        <h2>자주 묻는 질문</h2>
+        <p>협업/출연/콘텐츠 요청에 대한 기본 답변을 정리했습니다.</p>
+      </div>
+
+      <div class="accordion" role="region" aria-label="FAQ 목록">
+        <details class="qa" open>
+          <summary>콘텐츠 주제는 어떻게 제안하나요?</summary>
+          <p>댓글 또는 문의 폼에 질문을 남기면, 유사 주제를 묶어 QnA로 제작합니다.</p>
+        </details>
+        <details class="qa">
+          <summary>협업/인터뷰는 어떤 형태로 진행되나요?</summary>
+          <p>촬영/비대면 인터뷰 모두 가능하며, 사전에 질문지와 방향을 공유합니다.</p>
+        </details>
+        <details class="qa">
+          <summary>쇼츠 콘텐츠도 제작하나요?</summary>
+          <p>네. 핵심 요약(30~60초) 형태로, 정규 영상과 함께 병행합니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <footer class="footer" id="contact">
+    <div class="container footer__inner">
+      <div>
+        <strong id="footerChannel">채널명</strong>
+        <p class="muted">콘텐츠 소개 페이지 · HTML/CSS/JS</p>
+      </div>
+      <div class="footer__links">
+        <a href="#top">맨 위로</a>
+        <a href="#subscribe">구독</a>
+        <a href="#contents">콘텐츠</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Video Modal -->
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden data-modal>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__panel" role="document">
+      <div class="modal__head">
+        <h3 id="modalTitle">채널 소개 영상</h3>
+        <button class="iconBtn" type="button" aria-label="닫기" data-modal-close>×</button>
+      </div>
+      <div class="modal__body">
+        <div class="ratio">
+          <!-- 기본은 안내문. 유튜브 embed로 바꾸려면 JS에서 URL 설정 -->
+          <div class="modal__placeholder">
+            <p class="muted">여기에 채널 소개 영상(유튜브 임베드)을 연결할 수 있어요.</p>
+            <p class="tiny muted">script.js의 <code>INTRO_EMBED_URL</code> 값만 바꾸면 됩니다.</p>
+          </div>
+          <iframe title="채널 소개 영상" allow="autoplay; encrypted-media" allowfullscreen hidden></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
